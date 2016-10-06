@@ -1,6 +1,6 @@
 ##1) Remarques sur le workspace  /Sébastien Dignoire, 
 
->- Pour compiler le workspace du git la première fois, on est obligé de compiler le package
+>Pour compiler le workspace du git la première fois, on est obligé de compiler le package
 scenario_msgs avant de compiler le reste, car beaucoup de package dépendent de celui-ci.
 
 >```
