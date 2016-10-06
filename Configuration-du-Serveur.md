@@ -1,11 +1,9 @@
-#1) Remarques sur le workspace  /Sébastien Dignoire, 
+##1) Remarques sur le workspace  /Sébastien Dignoire, 
 
-- Pour compiler le workspace du git la première fois, on est obligé de compiler le package
+>- Pour compiler le workspace du git la première fois, on est obligé de compiler le package
+scenario_msgs avant de compiler le reste, car beaucoup de package dépendent de celui-ci.
 
-scenario_msgs avant de compiler le reste, car beaucoup de package dépendent de celui-
-ci.
-
->$ catkin_make –pkg scenario_msgs
+>```$ catkin_make –pkg scenario_msgs
  $ catkin_make
 
 >La prise en main du projet n'est pas évidente, car il n'existe aucune documentation
