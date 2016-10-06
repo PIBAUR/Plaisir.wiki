@@ -16,9 +16,11 @@
 * [Dimensionnement électrique du robot](https://github.com/PIBAUR/Plaisir/wiki/Dimensionnement-%C3%A9lectrique-du-robot)
 
 ### ROS
-* [Evironnement de simulation 2D](https://github.com/PIBAUR/Plaisir/wiki/Evironnement-de-simulation-2D)
+* [Environnement de simulation 2D](https://github.com/PIBAUR/Plaisir/wiki/Evironnement-de-simulation-2D)
 * [Migration ros hydro problèmes rencontrés](https://github.com/PIBAUR/Plaisir/wiki/Migration-ros-hydro-probl%C3%A8mes-rencontr%C3%A9s)
-
+* [Gmapping](https://github.com/PIBAUR/Plaisir/wiki/Gmapping)
+* [Gmapping](https://github.com/PIBAUR/Plaisir/wiki/Gmapping)
+* [Gmapping](https://github.com/PIBAUR/Plaisir/wiki/Gmapping)
 ### Hardware
 * [Fabrication d'un robot](https://github.com/PIBAUR/Plaisir/wiki/Fabrication-d'un-robot)
 * [Liste du matériel](https://github.com/PIBAUR/Plaisir/wiki/Liste-du-mat%C3%A9riel)
