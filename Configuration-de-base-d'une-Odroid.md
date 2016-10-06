@@ -285,12 +285,13 @@ Enfin, redémarrer pour que les paramètres soient pris en charge
 * désactiver le message d'erreur "System program problem detected" : [https://chrisjean.com/fix-system-program-problem-detected-messages-from-ubuntu/](https://chrisjean.com/fix-system-program-problem-detected-messages-from-ubuntu/)!
 
 ## Remove “System Program Problem Detected” Messages From Ubuntu
+
 One of my Ubuntu systems would pop up the following message multiple times after logging in:
 
+...
 System program problem detected
-
 Do you want to report the problem now?
-
+...
 It was really annoying as simply closing the messages would cause them to return after a reboot.
 
 This was happening due to a number of files in the /var/crash/ directory. After removing these, the problem went away. I did so from the command line as follows:
