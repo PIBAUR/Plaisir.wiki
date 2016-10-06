@@ -305,34 +305,31 @@ While the idea of a crash report helping fix problems is nice, I really question
 
 To ensure that I never have to deal with them again, I disabled the apport service that is responsible for generating these crash reports.
 
-To disable the service, first edit the /etc/default/apport   file:
+To disable the service, first edit the `/etc/default/apport`   file:
 
-[chris@home ~]$ gksu gedit /etc/default/apport
+>`[chris@home ~]$ gksu gedit /etc/default/apport`
 
-coment# set this to 0 to disable apport, or to 1 to enable it
 
-coment# you can temporarily override this with
-
-coment# sudo service apport start force_start=1
-
-enabled=1
-
+>```
+# set this to 0 to disable apport, or to 1 to enable it
+># you can temporarily override this with
+># sudo service apport start force_start=1
+>enabled=1
+>```
 Then change enabled=1 to enabled=0:
 
-coment# set this to 0 to disable apport, or to 1 to enable it
-
-coment# you can temporarily override this with
-
-coment# sudo service apport start force_start=1
-
-enabled=0
+>```
+># set this to 0 to disable apport, or to 1 to enable it
+># you can temporarily override this with
+># sudo service apport start force_start=1
+>enabled=0
+>```
 
 Save and close the file.
 
-Finally, stop the still-running apport service:
-
-[chris@home ~]$ sudo stop apport
-
-apport stop/waiting
-
-[chris@home ~]$ 
+Finally, stop the still-running `apport` service:
+>```
+>[chris@home ~]$ sudo stop apport
+>apport stop/waiting
+>[chris@home ~]$ 
+>```
