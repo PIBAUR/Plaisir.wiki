@@ -3,8 +3,7 @@
 * [Configuration de base Odroid](https://github.com/PIBAUR/Plaisir/wiki/Configuration-de-base-d'une-Odroid)
 * [Configuration Nouvelle Odroid](https://github.com/PIBAUR/Plaisir/wiki/Configuration-d'une-nouvelle-odroid)
 * [Configuration Serveur](https://github.com/PIBAUR/Plaisir/wiki/Configuration-du-Serveur)
-* [Configuration Serveur](https://github.com/PIBAUR/Plaisir/wiki/Remarques-sur-le-workspace)
-https://github.com/PIBAUR/Plaisir/wiki/Remarques-sur-le-workspace
+* [Remarques-sur-le-workspace](https://github.com/PIBAUR/Plaisir/wiki/Remarques-sur-le-workspace)
 * [Observation-des-processus](https://github.com/PIBAUR/Plaisir/wiki/Observation-des-processus)
 * [architecture-des-noeuds-sur-les-robots](https://github.com/PIBAUR/Plaisir/wiki/architecture-des-noeuds-sur-les-robots)
 * [architecture-des-noeuds-sur-serveur](https://github.com/PIBAUR/Plaisir/wiki/architecture-des-noeuds-sur-serveur)
