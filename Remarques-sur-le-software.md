@@ -1,4 +1,4 @@
-##Remarques sur le software
+##Remarques sur le software  /Sébastien Dignoire,
 
 >Au lancement de launch_robots.sh, il peut y avoir des problèmes de synchronisation dus
 à ntpdate qui ne fonctionne pas toujours.
