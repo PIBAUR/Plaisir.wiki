@@ -1,4 +1,4 @@
->Il existe différentes méthodes sous ROS pour réaliser un SLAM. Le SLAM (Simultaneous
+Il existe différentes méthodes sous ROS pour réaliser un SLAM. Le SLAM (Simultaneous
 Localization And Mapping) est un algorithme permettant donc de construire une carte de
 l'environnement perçu par le robot en même temps qu'il se localise dans celle-ci.
 
