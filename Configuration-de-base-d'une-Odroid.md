@@ -288,9 +288,9 @@ Enfin, redémarrer pour que les paramètres soient pris en charge
 
 One of my Ubuntu systems would pop up the following message multiple times after logging in:
 
-...
-System program problem detected
-Do you want to report the problem now?
+
+`System program problem detected`
+`Do you want to report the problem now?`
 ...
 It was really annoying as simply closing the messages would cause them to return after a reboot.
 
