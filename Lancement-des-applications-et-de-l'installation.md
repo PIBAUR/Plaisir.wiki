@@ -4,6 +4,8 @@
 `echo digitalarti | sudo -S ap-hotspot start`
 `echo digitalarti | sudo -S ap-hotspot stop`
 
+Avec le routeur netgir le nom de résau est Digitalarti et le mot de passe est Di123456789
+
 # Mise en place du serveur
 à inclure dans le .bashrc
 
