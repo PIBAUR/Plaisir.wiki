@@ -33,6 +33,7 @@ export ROS_LOG_DIR=$ROS_HOME/log`
 `source $HOME/catkin_ws/devel/setup.bash`
 
 # Déploiement sur les robots
+A partir du serveur
 ## - Initialisation d'un robot
 * copy du .bashrc
 * deploiement et compilation du code source
