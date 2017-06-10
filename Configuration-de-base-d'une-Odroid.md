@@ -77,10 +77,10 @@ Enfin, il faut ajouter les lignes suivantes `.bashrc`:
 source /opt/ros/groovy/setup.bash
 source ~/catkin_ws/devel/setup.bash
 export ROS_MASTER_URI=http://192.168.150.1:11311
-export ROS_HOSTNAME=192.168.150.1XX 
-export ROS_IP=192.168.150.1XX
+export ROS_HOSTNAME=192.168.1.2XX 
+export ROS_IP=192.168.1.2XX
 ```	
->**Note :** *192.168.150.1XX* correspond à l'IP du *robot XX*. Exemple :  *192.168.150.101* pour *robot01*
+>**Note :** *192.168.1.2XX* correspond à l'IP du *robot XX*. Exemple :  *192.168.1.201* pour *robot01*
 
 ## 3. Configuration réseau
 ###3.1 Configurer le WiFi
@@ -89,7 +89,7 @@ export ROS_IP=192.168.150.1XX
  Puis ouvrer la fenêtre **Connexion réseaux** depuis le dashboard. Aller dans l'onglet **Sans-fils**, sélectionner le réseau voulu et faire **Éditer/Modifier**. Dans l'onglet IPv4, Changer la **Méthode** pour `Manuelle` et **ajouter** une adresse avec les paramètres suivants: 
  
 ```
-Adresse : 192.168.150.1XX
+Adresse : 192.168.1.2XX
 Masque sous-réseaux : 255.255.255.0
 Passerelle : 192.168.150.1 
 ``` 
