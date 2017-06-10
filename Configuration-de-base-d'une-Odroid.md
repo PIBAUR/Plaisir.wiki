@@ -51,30 +51,30 @@ En fonction de la façon dont a été effectuer l'image ou son écriture, il se 
 
 
 
-## 2. Installer ROS Groovy 
+## 2. Installer ROS kinetic 
 
-*(à mettre à jour pour Hydro)*
+*(à mettre à jour pour kinetic)*
 
-La version de ROS pour l'instant utilisée est **Groovy** pour **Ubuntu ARM**.
-> **ATTENTION :** *À mettre à jour, le projet est passé sous hydro*
-Il faut dans premier temps suivre les indications données sur le wiki de ROS : [Ubuntu ARM install of ROS Groovy](http://wiki.ros.org/groovy/Installation/UbuntuARM)
+La version de ROS pour l'instant utilisée est **kinetic** pour **Ubuntu ARM**.
+> **ATTENTION :** *À mettre à jour, le projet est passé sous kinetic*
+Il faut dans premier temps suivre les indications données sur le wiki de ROS : [Ubuntu ARM install of ROS kinetic](http://wiki.ros.org/kinetic/Installation/UbuntuARM)
 >**Note :** L'Odroid possède une architecture ARM, il faut donc suivre le tuto pour Archi ARM
 
 Puis il faut configurer **l'environnement ROS catkin**. Pour cela suivre les indications sur cette page : [Installing and Configuring Your ROS Environment](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment).
->**Note :** Pour Groovy et supérieur, il faut suivre la méthode **catkin**
+>**Note :** Pour kinetic et supérieur, il faut suivre la méthode **catkin**
 
-Il est nécessaire d'**installer** les paquets suivant : *ros-groovy-rospy / ros-groovy-roscpp /ros-groovy-actionlib /ros-groovy-nav_msgs*
+Il est nécessaire d'**installer** les paquets suivant : *ros-kinetic-rospy / ros-kinetic-roscpp /ros-kinetic-actionlib /ros-kinetic-nav_msgs / ros-kinetic-ntpdate / ros-kinetic-ssh *
 
 Ou copier directement la commande : 
 ```
-$ sudo apt-get install ros-groovy-rospy ros-groovy-roscpp ros-groovy-actionlib ros-groovy-nav_msgs
+$ sudo apt-get install ros-kinetic-rospy ros-kinetic-roscpp ros-kinetic-actionlib ros-kinetic-nav_msgs
 ```
-> **Note :** il faut ajouter le package move_base (`ros-hydro-move-base
+> **Note :** il faut ajouter le package move_base (`ros-kinetic-move-base
 
 Enfin, il faut ajouter les lignes suivantes `.bashrc`:
 
 ```
-source /opt/ros/groovy/setup.bash
+source /opt/ros/kinetic/setup.bash
 source ~/catkin_ws/devel/setup.bash
 export ROS_MASTER_URI=http://192.168.150.1:11311
 export ROS_HOSTNAME=192.168.1.2XX 
