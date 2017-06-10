@@ -26,17 +26,17 @@ wlan0     Link encap:Ethernet  HWaddr 10:fe:ed:24:39:8e
 - Dans l'onglet **"Paramètres IPv4"**, changer la valeur de la case **"Adresse"** pour la faire correspondre au numéro du robot (exemple : **"192.168.150.1XX"** pour le robot **"XX"**).
 
 Puis redémarrer.
->**Note :** pour tester la configuration Wi-Fi, lancer un `ping 192.168.150.1XX`
+>**Note :** pour tester la configuration Wi-Fi, lancer un `ping 192.168.1.2XX`
 	
 #3. Configuration de l'environnement
 Il faut d'abord se connecter par [`ssh`](http://doc.ubuntu-fr.org/ssh) à l'Odroid:
 
-	ssh odroid@192.168.150.1XX
+	ssh odroid@192.168.1.2XX
 >**Note :** Le mot de passe est **odroid**
 
 Éditer le fichier `/etc/hostname` et remplacer le numéro du robot par les deux derniers chiffres de l'IP du robot. Par exemple:
-**`robot00`** pour le robot dont l'IP est **192.168.100**,
-**`robot01`** pour le robot dont l'IP est **192.168.101**,
+**`robot00`** pour le robot dont l'IP est **192.168.200**,
+**`robot01`** pour le robot dont l'IP est **192.168.201**,
 etc.
 
 Éditer ensuite le fichier `/etc/hosts`. Mettez à jour le numéro du robot. Pour le robot42, le fichier doit contenir :
@@ -51,16 +51,16 @@ etc.
 	ff00::0 ip6-mcastprefix
 	ff02::1 ip6-allnodes
 
-Éditer le fichier `~/.bashrc` et modifier la valeurs des paramètres `ROS_IP` et `ROS_HOSTNAME` pour qu'ils correspondent à l'IP du robot. Par exemple, pour le robot dont l'IP est **192.168.150.142** il faut avoir les lignes suivantes :
+Éditer le fichier `~/.bashrc` et modifier la valeurs des paramètres `ROS_IP` et `ROS_HOSTNAME` pour qu'ils correspondent à l'IP du robot. Par exemple, pour le robot dont l'IP est **192.168.1.242** il faut avoir les lignes suivantes :
 
-	export ROS_HOSTNAME=192.168.150.142
-	export ROS_IP=192.168.150.142
+	export ROS_HOSTNAME=192.168.1.242
+	export ROS_IP=192.168.1.242
 
 > **Note :** Parfois, il peut-être nécessaire de rajouter dans le fichier `~\catkin_ws\devel\env.sh` les lignes suivantes:
 >```
 > export ROS_MASTER_URI=http://192.168.150.1:11311
-> export ROS_HOSTNAME=192.168.150.101
-> export ROS_IP=192.168.150.101
+> export ROS_HOSTNAME=192.168.1.201
+> export ROS_IP=192.168.1.201
 > ```
 
 #4. Configuration du ssh
@@ -69,10 +69,10 @@ etc.
 
 Il faut exporter la clé ssh de l'ordinateur serveur vers la nouvelle Odroid. Pour cela, en local , faire :
 
-	$ ssh-copy-id odroid@192.168.150.1XX
+	$ ssh-copy-id odroid@192.168.1.2XX
 Puis :
 
-	$ ssh-keyscan -t rsa 192.168.150.1XX
+	$ ssh-keyscan -t rsa 192.168.1.2XX
 Et copier la ligne :
 		
     192.168.150.1XX ssh-rsa AAAAB3NzaC1yc2EAAAABIwAAAQEAwH5EXZG...
