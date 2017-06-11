@@ -43,7 +43,7 @@ Pour écrire une image il suffit de choisir le fichier à écrire comme entrée 
  si `/dev/sdb` est le module mémoire.
  
 
- >**Note bis :**  la commande `dd` n'affiche pas de verbose tant tout se déroule bien.
+ >**Note bis :**  la commande `dd` n'affiche pas de verbose quant tout se déroule bien.
  
 En fonction de la façon dont a été effectuer l'image ou son écriture, il se peut que **l'espace total du module mémoire ne soit pas disponible**. Il faut donc vérifier avec un outil comme [gparted](http://doc.ubuntu-fr.org/gparted) par exemple.
 >**Note :** En cas de modification des partitions avec `gparted`, il ne faut pas modifier la taille de la première partition.
