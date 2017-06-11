@@ -26,6 +26,10 @@ Cette page est dédiée à la création/configuration d'une nouvelle image pour 
 Il faut dans un premier temps écrire une **image** d'ubuntu sur le module mémoire **eMMC** de l'odroid. Le module mémoire doit être converti en microSD avec l'adapateur fournit afin de le connecter à l'ordinateur. Une fois le module connecté, il faut l'identifier dans le dossier `/dev`.
 >**Note :** le module est composé de deux partitions et devrait appraraitre sous le nom **sdX** et les partition comme **sdX1** et **sdX2**
 
+>**Note  :** Il faut démonter les partitions du module mémoire pour pouvoir écrire dessus : 
+ >`$sudo umount /dev/sdb1`
+ >`$sudo umount /dev/sdb2`
+
 On utilise pour cela la commande [dd](http://doc.ubuntu-fr.org/dd)  pour écrire l'image sur le module :
 
     dd if="input_file" of="output_file"
@@ -37,10 +41,7 @@ Pour écrire une image il suffit de choisir le fichier à écrire comme entrée 
 
 	sudo dd if="image.iso" of="/dev/sdb"  
  si `/dev/sdb` est le module mémoire.
- >**Note  :** Il faut démonter les partitions du module mémoire pour pouvoir écrire dessus : 
- >`$sudo umount /dev/sdb1`
- >`$sudo umount /dev/sdb2`
-
+ 
 
  >**Note bis :**  la commande `dd` n'affiche pas de verbose tant tout se déroule bien.
  
