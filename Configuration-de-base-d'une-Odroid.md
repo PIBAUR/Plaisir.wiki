@@ -64,6 +64,8 @@ Il faut dans premier temps suivre les indications données sur le wiki de ROS : 
 Puis il faut configurer **l'environnement ROS catkin**. Pour cela suivre les indications sur cette page : [Installing and Configuring Your ROS Environment](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment).
 >**Note :** Pour kinetic et supérieur, il faut suivre la méthode **catkin**
 
+Il est nécessaire d'**installer** les paquets suivant : ntpdate / ssh
+
 Il est nécessaire d'**installer** les paquets suivant : *ros-kinetic-rospy / ros-kinetic-roscpp /ros-kinetic-actionlib /ros-kinetic-nav_msgs / ros-kinetic-ntpdate / ros-kinetic-ssh *
 
 Ou copier directement la commande : 
