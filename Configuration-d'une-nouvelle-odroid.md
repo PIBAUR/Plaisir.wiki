@@ -43,7 +43,7 @@ etc.
 
 	127.0.0.1       localhost
 	127.0.1.1       robot42
-	192.168.150.1   odroid-serveur
+	192.168.1.151   odroid-serveur
 
 	# The following lines are desirable for IPv6 capable hosts
 	::1     ip6-localhost ip6-loopback
@@ -58,7 +58,7 @@ etc.
 
 > **Note :** Parfois, il peut-être nécessaire de rajouter dans le fichier `~\catkin_ws\devel\env.sh` les lignes suivantes:
 >```
-> export ROS_MASTER_URI=http://192.168.150.1:11311
+> export ROS_MASTER_URI=http://192.168.1.151:11311
 > export ROS_HOSTNAME=192.168.1.201
 > export ROS_IP=192.168.1.201
 > ```
