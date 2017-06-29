@@ -56,7 +56,7 @@ etc.
 	export ROS_HOSTNAME=192.168.1.242
 	export ROS_IP=192.168.1.242
 
-> **Note :** Parfois, il peut-être nécessaire de rajouter dans le fichier `~\catkin_ws\devel\env.sh` les lignes suivantes:
+> **Note :**il est nécessaire de rajouter dans le fichier `~\catkin_ws\devel\setup.sh` les lignes suivantes:
 >```
 > export ROS_MASTER_URI=http://192.168.1.151:11311
 > export ROS_HOSTNAME=192.168.1.201
