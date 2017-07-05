@@ -79,7 +79,7 @@ Enfin, il faut ajouter les lignes suivantes `.bashrc`:
 ```
 source /opt/ros/kinetic/setup.bash
 source ~/catkin_ws/devel/setup.bash
-export ROS_MASTER_URI=http://192.168.150.1:11311
+export ROS_MASTER_URI=http://192.168.1.151:11311
 export ROS_HOSTNAME=192.168.1.2XX 
 export ROS_IP=192.168.1.2XX
 ```	
@@ -94,7 +94,7 @@ export ROS_IP=192.168.1.2XX
 ```
 Adresse : 192.168.1.2XX
 Masque sous-réseaux : 255.255.255.0
-Passerelle : 192.168.150.1 
+Passerelle : 192.168.1.151 
 ``` 
 
 ###3.2 NTP
@@ -102,9 +102,9 @@ Le package [`ntp`](http://doc.ubuntu-fr.org/ntp) permet de synchroniser l'horlog
 Pour cela éditer le fichier `/etc/ntp.conf` et ajouter les lignes suivantes : 
 
 ```
-listen on 192.168.150.1
+listen on 192.168.1.151
 
-server 192.168.150.1
+server 192.168.1.151
 
 disable auth
 broadcastclient
