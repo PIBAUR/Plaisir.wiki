@@ -47,6 +47,8 @@ en indiquant les robots en fonction
 écrit par Olivier en python
 
 ### actions : choisit et envois les scénarios à jouer
+travail entre autre avec src/scénario_lib
+dans items et nodes il y a divers fonctions dont playNode
 
 
 
