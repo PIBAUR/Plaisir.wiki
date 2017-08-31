@@ -34,14 +34,14 @@ main =
 import 
 ### Ce qu'il fait :  programme et lance ?????????????
 prépare les robots dans leurs divers fonctions
-<!-- MACHINES  → Préparation d'un environnement :  catkin_ws/devel/env.sh
-<!-- PATH_VIZ →     route_topic ????????
-<!-- HARDWARE → launch/robot_hardware.launch
-<!-- SCENARIO →    name="robot_manager" pkg="robot" type="__init__.py"
-<!-- MEDIA PLAYER →   "media_player""__init__.py" avec ou sans affiche_info
-<!-- MOVING AND OBSTACLES → name="path_follower" pkg="path_follower" type="path_follower_node"
-<!-- WATCH DOG → name="rplidar_watch_dog" pkg="rplidar_watch_dog" type="__init__.py"
-<!-- LOCALISATION --><!-- TO BYPASS LOCALISATION → ???????????????????????????????
+ MACHINES  → Préparation d'un environnement :  catkin_ws/devel/env.sh
+ PATH_VIZ →     route_topic ????????
+ HARDWARE → launch/robot_hardware.launch
+ SCENARIO →    name="robot_manager" pkg="robot" type="__init__.py"
+ MEDIA PLAYER →   "media_player""__init__.py" avec ou sans affiche_info
+ MOVING AND OBSTACLES → name="path_follower" pkg="path_follower" type="path_follower_node"
+ WATCH DOG → name="rplidar_watch_dog" pkg="rplidar_watch_dog" type="__init__.py"
+ LOCALISATION --><!-- TO BYPASS LOCALISATION → ???????????????????????????????
 
 ////////////////////////////////////////////////////////////////////////////////////
 
