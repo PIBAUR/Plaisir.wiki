@@ -9,11 +9,11 @@
 /robotxx/MD25
 
 
-**"Notre_Bon_Plaisir.sh"** sur le serveur général
-"Notre_Bon_Plaisir.sh" sur le serveur pour chaques robots
-_"Notre_Bon_Plaisir.sh"_ sur les robots
-/
-/Return/Enter
+>**"Notre_Bon_Plaisir.sh"** sur le serveur général
+>"Notre_Bon_Plaisir.sh" sur le serveur pour chaques robots
+>_"Notre_Bon_Plaisir.sh"_ sur les robots
+
+///////////////////////////////////////////////////////////
 
 # 1er programme **"Notre_Bon_Plaisir.sh"**
 chemin : Bureau
@@ -21,7 +21,7 @@ NODE ou PROGRAMME NAME = **"Notre_Bon_Plaisir.sh"**
 main = lance l'interface
 import 
 ### Ce qu'il fait : lance l'interface python ~/catkin_ws/run/Notre_Bon_Plaisir/__init__.py
-/
+/////////////////////////////////////////////////////////
 /
 /
 
