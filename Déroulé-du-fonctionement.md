@@ -22,6 +22,8 @@ main = lance l'interface
 import 
 ### Ce qu'il fait : lance l'interface python ~/catkin_ws/run/Notre_Bon_Plaisir/__init__.py
 
+
+
 # 2em programme lancé par 1 **"Notre_Bon_Plaisir"  __init__.py**
 chemin : /home/artlab/catkin_ws/run/Notre_Bon_Plaisir
 NODE ou PROGRAMME NAME = **"Notre_Bon_Plaisir"  __init__.py**
@@ -29,12 +31,16 @@ main =
 import 
 ### Ce qu'il fait : interface fonctions d'interface de démarrage de l'installation. Lance "gui/gui_Notre_Bon_Plaisir" ou modifier ou kill
 
+
+
 # 3em programme lancé par 2
 chemin : /home/artlab/catkin_ws/run/gui/
 NODE ou PROGRAMME NAME = gui_Notre_Bon_Plaisir"
 main = 
 import 
 ### Ce qu'il fait : programme qui lance rosrun installation_manager __init__.py
+
+
 
 # 4Aem programme lancé par 3
 chemin : /home/artlab/catkin_ws/src/installation_manager/src
@@ -44,6 +50,8 @@ import
 ### Ce qu'il fait : programme et lance  ping des robots pour voir ceux présents.
 Lance 5AA: "python", "/home/artlab/catkin_ws/src/gui_execution_diagram/src/__init__.py"
 lance 5AB: launch_robots.sh
+
+
 
 # 4A'em programme lancé par 3
 chemin : /home/artlab/catkin_ws/src/installation_manager/src
@@ -55,6 +63,8 @@ ping des robots pour voir ceux présents.
 Lance 5AA: "python", "/home/artlab/catkin_ws/src/gui_execution_diagram/src/__init__.py"
 lance 5AB: launch_robots_info.sh
 
+
+
 # 5AA em programme lancé par 4
 chemin : /home/artlab/catkin_ws/src/gui_execution_diagram/src
 NODE ou PROGRAMME NAME = "gui_execution_diagram/__init__.py"
@@ -62,6 +72,7 @@ main = ExecutionDiagram(fileToOpen, switchToMultiRobots, start)
 import src.launch_utils.src as launch_utils
 ### Ce qu'il fait : programme qui lance 
 Lance 6AA:lance le fichier d'exe si tout va bien"gui_execution_diagram/src/ui/__init__.py"
+
 
 
 # 6AAem programme lancé par 5A
@@ -74,6 +85,7 @@ from canvas import Canvas
 ### Ce qu'il fait : generateur d'états permet de créer sauvegarder et exécuter un diagramme
 
 
+
 # 5AB em programme lancé par 4 
 chemin : /home/artlab/catkin_ws/run/robot
 NODE ou PROGRAMME NAME =  launch_robots.sh
@@ -82,6 +94,7 @@ import
 ### Ce qu'il fait : programme et lance 
 Lance 6ABA : bash~/catkin_ws/run/robot/script_before_launch_for_robot.sh XX
 Lance 6ABA : pour chaque robots et init_robots.launch pour tous
+
 
 
 # 6ABA em programme lancé par 5B
@@ -93,6 +106,7 @@ import
 ssh odroid@$ROBOTS_BASE_IP$robot 'echo odroid|sudo -S service ntp stop; echo odroid|sudo -S ntpdate $ROS_MASTER_IP;export DISPLAY=:0;xset s off -dpms;xdotool mousemove 1920 1080;rm -rf /home/odroid/.ros/log' (netoyage)
 
 
+
 # 6ABB em programme lancé par 5B ??????????????????
 chemin : /home/artlab/catkin_ws/src/robot/launch
 NODE ou PROGRAMME NAME =  init_robots.launch
@@ -100,6 +114,7 @@ main =
 import 
 ### Ce qu'il fait :  programme et lance
 Lance 7ABB : celui du pluriel lance ceux du singulier init_robot.launch
+
 
 
 # 7ABB em programme lancé par 5B ?????????????????????????????
@@ -117,6 +132,8 @@ prépare les robots dans leurs divers fonctions
 <!-- MOVING AND OBSTACLES → name="path_follower" pkg="path_follower" type="path_follower_node"
 <!-- WATCH DOG → name="rplidar_watch_dog" pkg="rplidar_watch_dog" type="__init__.py"
 <!-- LOCALISATION --><!-- TO BYPASS LOCALISATION → ???????????????????????????????
+
+
 
 # 8ABBE em programme lancé par 7ABB ??????????????????????????
 chemin : /home/artlab/catkin_ws/src/media_player/src
