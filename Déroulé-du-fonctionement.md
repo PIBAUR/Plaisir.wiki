@@ -24,6 +24,8 @@ import
 
 
 
+
+
 # 2em programme lancé par 1 **"Notre_Bon_Plaisir"  __init__.py**
 chemin : /home/artlab/catkin_ws/run/Notre_Bon_Plaisir
 NODE ou PROGRAMME NAME = **"Notre_Bon_Plaisir"  __init__.py**
