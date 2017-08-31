@@ -11,7 +11,7 @@
 * [situation-des-executables-et-organisation-du-demarage](https://github.com/PIBAUR/Plaisir/wiki/situation-des-executables-et-organisation-du-demarage)
 * [deroule du fonctionnement serveur](https://github.com/PIBAUR/Plaisir/wiki/D%C3%A9roul%C3%A9-du-fonctionement
 )
-* [deroule du fonctionnement serveur](https://github.com/PIBAUR/Plaisir/wiki/D%C3%A9roul%C3%A9-du-fonctionnement-robots
+* [deroule du fonctionnement robots](https://github.com/PIBAUR/Plaisir/wiki/D%C3%A9roul%C3%A9-du-fonctionnement-robots
 )
 
 
