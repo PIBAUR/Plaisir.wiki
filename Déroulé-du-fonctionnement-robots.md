@@ -45,13 +45,23 @@ prépare les robots dans leurs divers fonctions
 
 ////////////////////////////////////////////////////////////////////////////////////
 
-# 8ABBE em programme _**"media_player/__init__.py"**_ lancé par 7ABB ??????????????????????????_**"media_player/__init__.py"**_
+# 8ABBA em programme _**"media_player/__init__.py"**_ lancé par 7ABB
 chemin : /home/artlab/catkin_ws/src/media_player/src
 NODE ou PROGRAMME NAME = 
 main = 
 import =from std_msgs.msg import Float64 as Float64Msg 
 from scenario_msgs.msg import Scenario as ScenarioMsg 
 from scenario_msgs.msg import PathFeedback as PathFeedbackMsg
-### Ce qu'il fait :  programme et lance ?????????????
-prépare les robots dans leurs divers fonctions
- ???????????????????????????????
+### Ce qu'il fait : ?????????????
+
+////////////////////////////////////////////////////////////////////////////////////
+
+# 8ABBE em programme _**"media_player/__init__.py"**_ lancé par 7ABB
+chemin : /home/artlab/catkin_ws/src/media_player/src
+NODE ou PROGRAMME NAME = 
+main = 
+import =from std_msgs.msg import Float64 as Float64Msg 
+from scenario_msgs.msg import Scenario as ScenarioMsg 
+from scenario_msgs.msg import PathFeedback as PathFeedbackMsg
+### Ce qu'il fait : ?????????????
+
