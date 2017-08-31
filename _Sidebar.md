@@ -9,6 +9,7 @@
 * [architecture-des-noeuds-sur-les-robots](https://github.com/PIBAUR/Plaisir/wiki/architecture-des-noeuds-sur-les-robots)
 * [architecture-des-noeuds-sur-serveur](https://github.com/PIBAUR/Plaisir/wiki/architecture-des-noeuds-sur-serveur)
 * [situation-des-executables-et-organisation-du-demarage](https://github.com/PIBAUR/Plaisir/wiki/situation-des-executables-et-organisation-du-demarage)
+* [architecture-des-noeuds-sur-serveur](https://github.com/PIBAUR/Plaisir/wiki/architecture-des-noeuds-sur-serveur)
 
 
 ### Etudes
