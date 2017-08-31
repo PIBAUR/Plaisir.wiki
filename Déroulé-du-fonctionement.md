@@ -39,7 +39,7 @@ import
 ### Ce qu'il fait : lance l'interface python ~/catkin_ws/run/Notre_Bon_Plaisir/__init__.py
 ////////////////////////////////////////////////////////////////////////////////////
 
-# 2em programme lancé par 1 **"Notre_Bon_Plaisir"  __init__.py**
+# 2em programme **"Notre_Bon_Plaisir/__init__.py"** lancé par 1 
 chemin : /home/artlab/catkin_ws/run/Notre_Bon_Plaisir
 NODE ou PROGRAMME NAME = **"Notre_Bon_Plaisir"  __init__.py**
 main = 
@@ -48,7 +48,7 @@ import
 ////////////////////////////////////////////////////////////////////////////////////
 
 
-# 3em programme lancé par 2 **"gui_Notre_Bon_Plaisir"**
+# 3em programme **"gui_Notre_Bon_Plaisir"** lancé par 2
 chemin : /home/artlab/catkin_ws/run/gui/
 NODE ou PROGRAMME NAME = **"gui_Notre_Bon_Plaisir"**
 main = 
@@ -57,7 +57,7 @@ import
 ////////////////////////////////////////////////////////////////////////////////////
 
 
-# 4Aem programme lancé par 3 **installation_manager/ __init__.py**
+# 4Aem programme  **installation_manager/src/__init__.py** lancé par 3
 chemin : /home/artlab/catkin_ws/src/installation_manager/src
 NODE ou PROGRAMME NAME = **installation_manager/ __init__.py**
 main = 
@@ -68,7 +68,7 @@ lance 5AB: launch_robots.sh
 ////////////////////////////////////////////////////////////////////////////////////
 
 
-# 4A'em programme lancé par 3 **installation_manager/__init_info__.py**
+# 4A'em programme **installation_manager/src/__init_info__.py** lancé par 3
 chemin : /home/artlab/catkin_ws/src/installation_manager/src
 NODE ou PROGRAMME NAME =  **installation_manager/__init_info__.py**
 main = 
@@ -80,7 +80,7 @@ lance 5AB: launch_robots_info.sh
 ////////////////////////////////////////////////////////////////////////////////////
 
 
-# 5AA em programme lancé par 4 **"gui_execution_diagram/__init__.py"**
+# 5AA em programme **"gui_execution_diagram/src/__init__.py"** lancé par 4
 chemin : /home/artlab/catkin_ws/src/gui_execution_diagram/src
 NODE ou PROGRAMME NAME = **"gui_execution_diagram/__init__.py"**
 main = ExecutionDiagram(fileToOpen, switchToMultiRobots, start)
@@ -90,7 +90,7 @@ Lance 6AA:lance le fichier d'exe si tout va bien"gui_execution_diagram/src/ui/_
 
 ////////////////////////////////////////////////////////////////////////////////////
 
-# 6AAem programme lancé par 5A **"gui_execution_diagram/src/ui/__init__.py"**
+# 6AAem programme **"gui_execution_diagram/src/ui/__init__.py"** lancé par 5A 
 chemin : /home/artlab/catkin_ws/src/gui_execution_diagram/src/ui
 NODE ou PROGRAMME NAME = **"gui_execution_diagram/src/ui/__init__.py"**
 main = ExecutionDiagram(fileToOpen, switchToMultiRobots, start)
@@ -101,7 +101,7 @@ from canvas import Canvas
 ////////////////////////////////////////////////////////////////////////////////////
 
 
-# 5AB em programme lancé par 4 **launch_robots.sh**
+# 5AB em programme **launch_robots.sh** lancé par 4
 chemin : /home/artlab/catkin_ws/run/robot
 NODE ou PROGRAMME NAME =  **launch_robots.sh**
 main = 
@@ -112,9 +112,9 @@ Lance 6ABB : pour chaque robots et init_robots.launch pour tous
 
 ////////////////////////////////////////////////////////////////////////////////////
 
-# 6ABA em programme lancé par 5AB
+# 6ABA em programme  "script_before_launch_for_robot.sh" lancé par 5AB
 chemin : /home/artlab/catkin_ws/run/robot
-NODE ou PROGRAMME NAME =  script_before_launch_for_robot.sh
+NODE ou PROGRAMME NAME =  "script_before_launch_for_robot.sh"
 main = 
 import 
 ### Ce qu'il fait : programme prépare les robots
@@ -122,9 +122,9 @@ ssh odroid@$ROBOTS_BASE_IP$robot 'echo odroid|sudo -S service ntp stop; echo odr
 
 ////////////////////////////////////////////////////////////////////////////////////
 
-# 6ABB em programme lancé par 5AB ??????????????????
+# 6ABB em programme "init_robots.launch" lancé par 5AB ??????????????????
 chemin : /home/artlab/catkin_ws/src/robot/launch
-NODE ou PROGRAMME NAME =  init_robots.launch
+NODE ou PROGRAMME NAME =  "init_robots.launch"
 main = 
 import 
 ### Ce qu'il fait :  programme et lance
@@ -132,7 +132,7 @@ Lance 7ABB : celui du pluriel lance ceux du singulier init_robot.launch
 
 ////////////////////////////////////////////////////////////////////////////////////
 
-# 7ABB em programme lancé par 6ABB_**"init_robot.launch"**_
+# 7ABB em programme _**"init_robot.launch"**_ lancé par 6ABB
 chemin : /home/artlab/catkin_ws/src/robot/launch
 NODE ou PROGRAMME NAME =  _**"init_robot.launch"**_
 main = 
@@ -150,9 +150,9 @@ prépare les robots dans leurs divers fonctions
 
 ////////////////////////////////////////////////////////////////////////////////////
 
-# 8ABBE em programme lancé par 7ABB ??????????????????????????_**"media_player/__init__.py"**_
+# 8ABBE em programme _**"media_player/__init__.py"**_ lancé par 7ABB ??????????????????????????_**"media_player/__init__.py"**_
 chemin : /home/artlab/catkin_ws/src/media_player/src
-NODE ou PROGRAMME NAME =  _**"media_player/__init__.py"**_
+NODE ou PROGRAMME NAME = 
 main = 
 import =from std_msgs.msg import Float64 as Float64Msg 
 from scenario_msgs.msg import Scenario as ScenarioMsg 
