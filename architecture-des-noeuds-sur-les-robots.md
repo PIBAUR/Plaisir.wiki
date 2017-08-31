@@ -1,26 +1,15 @@
 Description de l'architecture.
 
-
-
 # Topic :   /robotxx/cmd_vel
-
 ### donne : Les vitesses linéaires et angulaires en mètres  par seconde et  en radiant par secondes
-
-
 ### Ecrit part :
-
 /robotxx/rplidar_watche_dog...............une vitesse nul
-
 /robotxx/path_follower_chorégraphic...................la vitesse à jouer
-
 /robotxx/robot_manager....................depuis les info de front_obstacle les vitesses corigées en cas d'obstacle
-
 /robotxx/path_follower....................Si ne reçoit rien de choregraphic, la vitesse à jouer
-
-
 ### Lu part :
-
 /robotxx/MD25
+
 
 # Noeud:   /robotxx/MD25
 
