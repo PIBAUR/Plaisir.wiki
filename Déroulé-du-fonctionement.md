@@ -1,10 +1,13 @@
 
 # si " 6'ABC " 6= C'est l'étape --- 
 ////////////////////////////////////////////////////////////////////////////////////
+
 #' ou " = Cela veut dire une autre version lancée --- 
 ////////////////////////////////////////////////////////////////////////////////////
+
 #ABC indique les programmes lancés parallèlement par le programme précédent (exemple si "C" cela veut dire qu'il y a au total 3 programmes lancé parallèlement)
 ////////////////////////////////////////////////////////////////////////////////////
+
 # Topic :   /robotxx/cmd_vel
 ### donne : Les vitesses linéaires et angulaires en mètres  par seconde et  en radiant par secondes
 ### Ecrit part :
