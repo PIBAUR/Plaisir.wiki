@@ -13,7 +13,8 @@
 )
 * [deroule du fonctionnement robots](https://github.com/PIBAUR/Plaisir/wiki/D%C3%A9roul%C3%A9-du-fonctionnement-robots
 )
-
+* [deroule du fonctionnement des scenarios](https://github.com/PIBAUR/Plaisir/wiki/D%C3%A9roul%C3%A9-du-fonctionnement-robots
+)
 
 ### Etudes
 * [Dimensionnement mécanique du robot](https://github.com/PIBAUR/Plaisir/wiki/Dimensionnement-m%C3%A9canique-du-robot)
