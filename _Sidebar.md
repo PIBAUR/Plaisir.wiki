@@ -13,7 +13,7 @@
 )
 * [deroule du fonctionnement robots](https://github.com/PIBAUR/Plaisir/wiki/D%C3%A9roul%C3%A9-du-fonctionnement-robots
 )
-* [deroule du fonctionnement des scenarios](https://github.com/PIBAUR/Plaisir/wiki/D%C3%A9roul%C3%A9-du-fonctionnement-robots
+* [deroule du fonctionnement des scenarios](https://github.com/PIBAUR/Plaisir/wiki/D%C3%A9roul%C3%A9-du-fonctionnement-des-sc%C3%A9narios-et-films
 )
 
 ### Etudes
