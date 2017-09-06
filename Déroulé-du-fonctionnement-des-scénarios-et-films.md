@@ -7,3 +7,7 @@ dans "scénario_lib/src/item" par exemple, sont les outil qui servent à la sauv
 
 Media_player.html et media_player/__iniy__.py travaillent enssemble pour diriger le media player eyt envoyer des infos à affiche_info.py
 
+/home/artlab/catkin_ws/src/scenario_lib/src/items/nodes/**completeScenarioNode.py**  semble fabriquer le chemin intermédiaire pour rejoindre un point de démarage du prochain scénario
+
+/home/artlab/catkin_ws/src/scenario_lib/src/items/**robot.py** semble crer le message topic **scenarioMsg**
+
