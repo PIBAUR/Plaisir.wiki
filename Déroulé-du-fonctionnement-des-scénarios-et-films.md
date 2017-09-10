@@ -12,5 +12,6 @@ Media_player.html et media_player/__iniy__.py travaillent enssemble pour diriger
 /home/artlab/catkin_ws/src/scenario_lib/src/items/**robot.py** semble crer le message topic **scenarioMsg**
 
 /home/artlab/catkin_ws/src/scenario_lib/src/items/nodes/**playNode.py**: outil de lencement de la publication et de la lecture des scénarios.
+
 **path_feedback** ne sert que bà donner le numéro uid de la séquence joué et la fraction de scénario joué
 
