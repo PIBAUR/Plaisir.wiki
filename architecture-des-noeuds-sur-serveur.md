@@ -81,6 +81,4 @@ dans items et nodes il y a divers fonctions dont playNode
 
 ###  Écrit dans :
 
-/robotxx/freeze.......................ordre d’arrêt sous forme de booléen toujours thru sous forme de signal 
-
-/robotxx/scénario....................qui reçoit un scénario complet. Pour l'instant évolution scénario abandonnée
+...........................
