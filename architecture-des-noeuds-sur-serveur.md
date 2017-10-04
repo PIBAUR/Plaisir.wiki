@@ -82,3 +82,8 @@ dans items et nodes il y a divers fonctions dont playNode
 ###  Écrit dans :
 
 ...........................
+
+
+Dans src/scenario_lib/src/items/nodes.
+completeScénarioNode.py apelle travelScenarioNode.py puis chorégraphicScenarioNode.py
+
