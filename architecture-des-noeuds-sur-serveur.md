@@ -62,3 +62,25 @@ dans items et nodes il y a divers fonctions dont playNode
 /robotxx/freeze.......................ordre d’arrêt sous forme de booléen toujours thru sous forme de signal 
 
 /robotxx/scénario....................qui reçoit un scénario complet. Pour l'instant évolution scénario abandonnée
+
+
+
+
+# Noeud:   /topic_router_xxxxxxxxxxxxxxxxxxxxxxxxx
+
+écrit par Olivier en python
+
+### actions : Sert à positionner un visiteur hypothétique sur la carte avec rviz
+
+
+
+
+### Lit dans :
+
+….....................
+
+###  Écrit dans :
+
+/robotxx/freeze.......................ordre d’arrêt sous forme de booléen toujours thru sous forme de signal 
+
+/robotxx/scénario....................qui reçoit un scénario complet. Pour l'instant évolution scénario abandonnée
